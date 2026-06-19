@@ -1,0 +1,61 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# amplify — IMPORTANT: amplify_outputs.json is regenerated per environment
+amplify_outputs.json
+amplify/backend/amplify-meta.json
+amplify/backend/.temp
+amplify/#current-cloud-backend
+amplify/.config/local-*
+amplify/mock-data
+amplify/mock-api-resources
+amplify/.secret-*
+.amplify-hosting
+
+# AWS
+.aws-sam/
+.aws/
+
+# AI Assistant directories
+.bob/
+.claude/
+.cursor/
+
+# All dot directories (except .docs for documentation)
+.*/
+!.docs/
